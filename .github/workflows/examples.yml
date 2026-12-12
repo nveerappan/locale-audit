@@ -1,0 +1,15 @@
+name: Check example translations
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 locale_audit.py examples/en.json examples/nl.json
