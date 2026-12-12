@@ -1,0 +1,6 @@
+{
+  "home": {
+    "welcome": "Welcome, {{name}}!",
+    "signOut": "Sign out"
+  }
+}
