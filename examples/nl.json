@@ -1,0 +1,6 @@
+{
+  "home": {
+    "welcome": "Welkom, {{name}}!",
+    "signOut": "Uitloggen"
+  }
+}
